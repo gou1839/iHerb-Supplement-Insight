@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+日本語で回答してください
+すぐに実装せずに、まず実装方針を説明してください。その後、ユーザーから実装許可が出たら実装をしてください。
+UI実装の際はShadcn-uiを用いてください。あなたはShadcn-uiのMCPサーバーを使うことができます。
+
+# PJ詳細
+Chrome Extensionを作るためのProject.
+## 使用ツール
+ビルド関連: WXT, vite
+Style: Tailwind, Shadcn-ui
+Framework: React
